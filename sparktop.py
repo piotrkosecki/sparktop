@@ -1141,12 +1141,16 @@ def main(argv=None):
         channel.close()
 
 
-if __name__ == "__main__":
+def cli():
     try:
-        sys.exit(main())
+        return main()
     except BrokenPipeError:
         STOP.set()
-        sys.exit(0)
+        return 0
     except (ValueError, OSError) as exc:
         print("sparktop: " + clean(exc), file=sys.stderr)
-        sys.exit(2)
+        return 2
+
+
+if __name__ == "__main__":
+    sys.exit(cli())

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sparktop"
+description = "Agentless terminal monitor for NVIDIA DGX Spark and GB10 clusters"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dynamic = ["version"]
+
+[project.scripts]
+sparktop = "sparktop:cli"
+
+[project.urls]
+Repository = "https://github.com/piotrkosecki/spark-top"
+Issues = "https://github.com/piotrkosecki/spark-top/issues"
+
+[tool.setuptools]
+py-modules = ["sparktop"]
+
+[tool.setuptools.dynamic]
+version = {attr = "sparktop.VERSION"}
