@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Date: Thu, 03 Dec 2026 15:27:41 +0000
+Label: sparktop
+Origin: sparktop
+MD5Sum:
+ 626b5ed0d5f611eb0f89d83f55903992              813 Packages
+ 61b26f590b98bdfe9a4dbeea4fe462fd              582 Packages.gz
+SHA1:
+ 48f30629ae48e44ab0e9409eaef4ea549ff0f702              813 Packages
+ 0e54a3b7dcb4c454e51dde627b9935a5e8da47b7              582 Packages.gz
+SHA256:
+ d4f52ad39be7716cb02fce1d8a128201affebf41a8270becf8c5862cf7fe012e              813 Packages
+ e6527eebdb62345f7abeb01ef7edec72dba1b01205823bedd7965e5005c71a80              582 Packages.gz
+SHA512:
+ bed341e9a5e4612ea6d7e148b6b1c5c78329d1d328c5d19c221fea4a90d03f9a93328d0bad44002bb9bbfeb0bb1e490bc66dd87402ea9de0220012c764bf1148              813 Packages
+ 6b10fce64af4f99c1a48d2ce89c37eebc24a64133114337db438a914c7b3f8d5e12916ccee5268e5deab5f6b8194688d03502e2f133fe3a3267c0cd9b78ea77b              582 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQQUDsoTp1cgZB3o32whT8iuaBdqVQUCaxGKfRsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQIU/IrmgXalV1wgEA+2Na0y8fwHLogjGJaOvp
+bHFxCEM/78avbSmc8PG4dgIBAMmji/rAO0jyJv7sMaY99a6EjroKICr6rZ9H68EQ
+2dgB
+=4m+0
+-----END PGP SIGNATURE-----
