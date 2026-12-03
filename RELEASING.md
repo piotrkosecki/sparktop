@@ -34,17 +34,17 @@ retains the released packages. Use that branch in a separate worktree.
 
 ```sh
 git fetch origin gh-pages
-git worktree add ../spark-top-pages gh-pages
-cp "dist/sparktop_${version}_all.deb" ../spark-top-pages/apt/pool/
+git worktree add ../sparktop-pages gh-pages
+cp "dist/sparktop_${version}_all.deb" ../sparktop-pages/apt/pool/
 ```
 
-For a fresh clone, use `git worktree add --track -b gh-pages ../spark-top-pages origin/gh-pages` instead.
+For a fresh clone, use `git worktree add --track -b gh-pages ../sparktop-pages origin/gh-pages` instead.
 
-Run `scripts/index-apt.sh ../spark-top-pages/apt` on a machine with
+Run `scripts/index-apt.sh ../sparktop-pages/apt` on a machine with
 `apt-ftparchive` (Debian's `apt-utils`). The indexer can also run in Docker:
 
 ```sh
-docker run --rm -v "$PWD:/src:ro" -v "$PWD/../spark-top-pages:/pages" ubuntu:24.04 sh -ec '
+docker run --rm -v "$PWD:/src:ro" -v "$PWD/../sparktop-pages:/pages" ubuntu:24.04 sh -ec '
   apt-get update && apt-get install -y --no-install-recommends apt-utils
   /src/scripts/index-apt.sh /pages/apt
 '
@@ -57,7 +57,7 @@ and indices are final. Use the release keyring for the GnuPG commands only so
 Git can continue to use its normal signing key.
 
 ```sh
-cd ../spark-top-pages
+cd ../sparktop-pages
 gpg --homedir "$GNUPGHOME" --local-user "$fingerprint" --yes --output apt/InRelease --clearsign apt/Release
 gpg --homedir "$GNUPGHOME" --local-user "$fingerprint" --yes --armor --output apt/Release.gpg --detach-sign apt/Release
 gpg --homedir "$GNUPGHOME" --verify apt/InRelease

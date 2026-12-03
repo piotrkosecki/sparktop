@@ -25,7 +25,7 @@ import sys
 import threading
 import time
 
-VERSION = "0.2.1"
+VERSION = "0.2.2"
 STOP = threading.Event()
 REFRESH = threading.Event()
 MAX_NODES = 128

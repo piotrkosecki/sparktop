@@ -23,7 +23,7 @@ Priority: optional
 Architecture: all
 Maintainer: Piotr Kosecki <2283610+piotrkosecki@users.noreply.github.com>
 Depends: python3 (>= 3.9), openssh-client
-Homepage: https://github.com/piotrkosecki/spark-top
+Homepage: https://github.com/piotrkosecki/sparktop
 Description: terminal monitor for NVIDIA DGX Spark and GB10 clusters
  Displays GPU, CPU, memory, process and network telemetry. Uses existing
  SSH connections to monitor peers without installing agents on them.

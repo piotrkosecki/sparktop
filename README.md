@@ -35,16 +35,17 @@ Requires Python **3.9+** and OpenSSH. Interactive mode uses Python's `curses`
 
 ### APT (Ubuntu and Debian)
 
-Add the signed sparktop repository once:
+Add the signed sparktop repository. If you installed APT packages before
+v0.2.2, run these steps again to update the repository URL.
 
 ```sh
 (
   set -e
   key=$(mktemp)
   trap 'rm -f "$key"' EXIT
-  curl -fsSL https://piotrkosecki.github.io/spark-top/apt/sparktop.asc -o "$key"
+  curl -fsSL https://piotrkosecki.github.io/sparktop/apt/sparktop.asc -o "$key"
   sudo install -Dm644 "$key" /etc/apt/keyrings/sparktop.asc
-  echo 'deb [signed-by=/etc/apt/keyrings/sparktop.asc] https://piotrkosecki.github.io/spark-top/apt/ ./' |
+  echo 'deb [signed-by=/etc/apt/keyrings/sparktop.asc] https://piotrkosecki.github.io/sparktop/apt/ ./' |
     sudo tee /etc/apt/sources.list.d/sparktop.list >/dev/null
 )
 sudo apt update
@@ -52,16 +53,16 @@ sudo apt install sparktop
 ```
 
 APT will pick up new versions during regular upgrades. The
-[GitHub release](https://github.com/piotrkosecki/spark-top/releases/latest) also
+[GitHub release](https://github.com/piotrkosecki/sparktop/releases/latest) also
 includes a standalone `.deb`. The archive key fingerprint is
 `140E CA13 A757 2064 1DE8 DF6C 214F C8AE 6817 6A55`.
 
 ### Homebrew (macOS and Linux)
 
 ```sh
-brew tap piotrkosecki/spark-top https://github.com/piotrkosecki/spark-top
-brew trust --formula piotrkosecki/spark-top/sparktop  # Homebrew 6+
-brew install piotrkosecki/spark-top/sparktop
+brew tap piotrkosecki/sparktop https://github.com/piotrkosecki/sparktop
+brew trust --formula piotrkosecki/sparktop/sparktop  # Homebrew 6+
+brew install piotrkosecki/sparktop/sparktop
 ```
 
 ### pipx or uv
@@ -69,9 +70,9 @@ brew install piotrkosecki/spark-top/sparktop
 Install the wheel directly from the GitHub release:
 
 ```sh
-pipx install https://github.com/piotrkosecki/spark-top/releases/download/v0.2.1/sparktop-0.2.1-py3-none-any.whl
+pipx install https://github.com/piotrkosecki/sparktop/releases/download/v0.2.2/sparktop-0.2.2-py3-none-any.whl
 # Or with uv:
-uv tool install https://github.com/piotrkosecki/spark-top/releases/download/v0.2.1/sparktop-0.2.1-py3-none-any.whl
+uv tool install https://github.com/piotrkosecki/sparktop/releases/download/v0.2.2/sparktop-0.2.2-py3-none-any.whl
 ```
 
 ### Standalone script

@@ -15,8 +15,8 @@ dynamic = ["version"]
 sparktop = "sparktop:cli"
 
 [project.urls]
-Repository = "https://github.com/piotrkosecki/spark-top"
-Issues = "https://github.com/piotrkosecki/spark-top/issues"
+Repository = "https://github.com/piotrkosecki/sparktop"
+Issues = "https://github.com/piotrkosecki/sparktop/issues"
 
 [tool.setuptools]
 py-modules = ["sparktop"]
