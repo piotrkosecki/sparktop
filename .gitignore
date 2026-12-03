@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+artifacts/
+
+/VALIDATION.md
+/.venv/
+/build/
+/dist/
+*.egg-info/
