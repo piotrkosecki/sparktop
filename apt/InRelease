@@ -1,26 +1,26 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Thu, 03 Dec 2026 15:27:41 +0000
+Date: Thu, 03 Dec 2026 16:40:30 +0000
 Label: sparktop
 Origin: sparktop
 MD5Sum:
- 626b5ed0d5f611eb0f89d83f55903992              813 Packages
- 61b26f590b98bdfe9a4dbeea4fe462fd              582 Packages.gz
+ 57c3ca5d3af786ff885f2b18e3371415             1625 Packages
+ 5b21afade5e72da9785885306d79b2f1              778 Packages.gz
 SHA1:
- 48f30629ae48e44ab0e9409eaef4ea549ff0f702              813 Packages
- 0e54a3b7dcb4c454e51dde627b9935a5e8da47b7              582 Packages.gz
+ 047f599516a47ccde0981c079f40e06bcc760ef2             1625 Packages
+ f45031bd58a76d03d3b23b407d9a792698208ee6              778 Packages.gz
 SHA256:
- d4f52ad39be7716cb02fce1d8a128201affebf41a8270becf8c5862cf7fe012e              813 Packages
- e6527eebdb62345f7abeb01ef7edec72dba1b01205823bedd7965e5005c71a80              582 Packages.gz
+ 27c2eb592cf7865d830f89af80e8e4d139dacad6245569be2b59a49cb4679a62             1625 Packages
+ 695c4a46deeff33c1973436c55e524117f6605a5f578dc8d347c61181898893f              778 Packages.gz
 SHA512:
- bed341e9a5e4612ea6d7e148b6b1c5c78329d1d328c5d19c221fea4a90d03f9a93328d0bad44002bb9bbfeb0bb1e490bc66dd87402ea9de0220012c764bf1148              813 Packages
- 6b10fce64af4f99c1a48d2ce89c37eebc24a64133114337db438a914c7b3f8d5e12916ccee5268e5deab5f6b8194688d03502e2f133fe3a3267c0cd9b78ea77b              582 Packages.gz
+ a7d2bde60c4b83e97f1074b0e2c12963736fe0d45b4d642c66d4ca866ca70a2d2887fa60dfc16db9e9eeead83a9b65998836a2c2e734e6d7a972d335307adb46             1625 Packages
+ dfaf6250d0a3139fe5455f0b09af0ae90b41fce912c82711e3022e5c948e343b96acec717e98538a9a3fb26bf4b6d083718994fa062af47c5b33819d35f6df77              778 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQQUDsoTp1cgZB3o32whT8iuaBdqVQUCaxGKfRsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQIU/IrmgXalV1wgEA+2Na0y8fwHLogjGJaOvp
-bHFxCEM/78avbSmc8PG4dgIBAMmji/rAO0jyJv7sMaY99a6EjroKICr6rZ9H68EQ
-2dgB
-=4m+0
+iJEEARYKADkWIQQUDsoTp1cgZB3o32whT8iuaBdqVQUCaxGbfhsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQIU/IrmgXalVFmAD/UYFqvKPH33CQ+YWA1nmn
+QzBs9MVYuwgl8bUVl5LE6wgBALYmxkpAMMqWuDLtCVT8dfPlp32yjwpPaQVdwb/T
+dSsH
+=mvpg
 -----END PGP SIGNATURE-----

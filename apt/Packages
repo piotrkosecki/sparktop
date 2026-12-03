@@ -16,3 +16,21 @@ Description: terminal monitor for NVIDIA DGX Spark and GB10 clusters
  Displays GPU, CPU, memory, process and network telemetry. Uses existing
  SSH connections to monitor peers without installing agents on them.
 
+Package: sparktop
+Architecture: all
+Version: 0.2.2
+Priority: optional
+Section: utils
+Maintainer: Piotr Kosecki <2283610+piotrkosecki@users.noreply.github.com>
+Depends: python3 (>= 3.9), openssh-client
+Filename: pool/sparktop_0.2.2_all.deb
+Size: 21044
+MD5sum: 4201b4747e37dab0a43d2c3ada8bad4e
+SHA1: 3cc1bd17e6406d8b4aa46b59891b6e06824833a6
+SHA256: 1936109eec7f37cddef29459928fe5105798ea217830830308832bb5430c7450
+SHA512: 3d2bfbfec78aecf9327f3971ce09443ae366224e334613773255d5b157a00c4cfbd9b942fe48926b0a66fae7d3cf959b67317e58541257f205bb9107e20183de
+Homepage: https://github.com/piotrkosecki/sparktop
+Description: terminal monitor for NVIDIA DGX Spark and GB10 clusters
+ Displays GPU, CPU, memory, process and network telemetry. Uses existing
+ SSH connections to monitor peers without installing agents on them.
+
