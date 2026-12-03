@@ -11,9 +11,10 @@ permissions:
 jobs:
   tests:
     strategy:
+      fail-fast: false
       matrix:
         include:
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             python: "3.9"
           - os: macos-latest
             python: "3.14"
